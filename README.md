@@ -47,6 +47,7 @@
 
 #### ⭐ Recent Stars
 
+- [bagder/FOSDEM](https://github.com/bagder/FOSDEM) - Advice for FOSDEM attendees (today)
 - [ossf/criticality_score](https://github.com/ossf/criticality_score) - Gives criticality score for an open source project (4 days ago)
 - [kaspernissen/flickr-find-me](https://github.com/kaspernissen/flickr-find-me) - Find yourself in a Flickr album and download the originals. Face matching runs locally. (1 week ago)
 - [github/lever](https://github.com/github/lever) - Copilot skills for building feedback loops, delegating safely, and moving repeatable work into automations. (1 month ago)
@@ -56,7 +57,6 @@
 - [GeauxJD/newsletter-bot](https://github.com/GeauxJD/newsletter-bot) - Collects updates from OpenSSF meetings and projects to generate a Community Newsletter. (2 months ago)
 - [openvex/vexflow](https://github.com/openvex/vexflow) - A tool and framework to manage a vulnerability&#39;s assessment lifecycle through VEX. (2 months ago)
 - [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) - Zero-cloud local memory for 53 coding agents. Indexes session logs on disk, 590-token MCP schema, sub-ms search. (3 months ago)
-- [kusari-oss/waybill](https://github.com/kusari-oss/waybill) - SBOM Generator (3 months ago)
 
 
 
