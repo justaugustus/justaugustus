@@ -8,16 +8,16 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [ossf/scorecard](https://github.com/ossf/scorecard) - OpenSSF Scorecard - Security health metrics for Open Source (today)
+- [ossf/scorecard](https://github.com/ossf/scorecard) - OpenSSF Scorecard - Security health metrics for Open Source (1 day ago)
 - [bloomberg-science/reasoning-for-retrieval](https://github.com/bloomberg-science/reasoning-for-retrieval) - Code and data for &#34;Retrieval for Reasoning or Reasoning for Retrieval: A Legal Case&#34; (EACL 2027) (1 week ago)
-- [kubernetes/community](https://github.com/kubernetes/community) - Kubernetes Community Documentation (1 week ago)
+- [kubernetes/community](https://github.com/kubernetes/community) - Kubernetes Community Documentation (2 weeks ago)
 - [justaugustus/setlist](https://github.com/justaugustus/setlist) - Talks and demos by Stephen Augustus (2 weeks ago)
 - [ossf/scorecard-action](https://github.com/ossf/scorecard-action) - Official GitHub Action for OpenSSF Scorecard. (2 weeks ago)
 - [ossf/allstar](https://github.com/ossf/allstar) - GitHub App to set and enforce security policies (2 weeks ago)
 - [ossf/scorecard-infra](https://github.com/ossf/scorecard-infra) - OpenSSF Scorecard infrastructure (2 weeks ago)
 - [uwu-tools/bomcard](https://github.com/uwu-tools/bomcard) - Score every dependency in an SBOM with OpenSSF Scorecard (3 weeks ago)
 - [ossf/tac](https://github.com/ossf/tac) - Technical Advisory Council (4 weeks ago)
-- [justaugustus/justaugustus.github.io](https://github.com/justaugustus/justaugustus.github.io) -  (4 weeks ago)
+- [justaugustus/justaugustus.github.io](https://github.com/justaugustus/justaugustus.github.io) -  (1 month ago)
 
 #### 🔭 Latest releases I've contributed to
 
@@ -34,7 +34,7 @@
 
 #### 🔨 My recent Pull Requests
 
-- [SIG Release: Update leadership](https://github.com/kubernetes/community/pull/9283) on [kubernetes/community](https://github.com/kubernetes/community) (4 days ago)
+- [SIG Release: Update leadership](https://github.com/kubernetes/community/pull/9283) on [kubernetes/community](https://github.com/kubernetes/community) (5 days ago)
 - [:sparkles: Evaluate more OSPS Level 1 requirements](https://github.com/ossf/scorecard/pull/5520) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 week ago)
 - [build(deps): bump github.com/ossf/scorecard/v5 to v5.7.0](https://github.com/ossf/allstar/pull/934) on [ossf/allstar](https://github.com/ossf/allstar) (2 weeks ago)
 - [deps: Update `ossf/scorecard` to v5.7.0](https://github.com/ossf/scorecard-infra/pull/167) on [ossf/scorecard-infra](https://github.com/ossf/scorecard-infra) (2 weeks ago)
@@ -42,12 +42,12 @@
 - [:book: Point getting started at the v2.6.0 example workflows](https://github.com/ossf/scorecard-action/pull/1750) on [ossf/scorecard-action](https://github.com/ossf/scorecard-action) (2 weeks ago)
 - [:seedling: Bump action tag for v2.6.0 release](https://github.com/ossf/scorecard-action/pull/1749) on [ossf/scorecard-action](https://github.com/ossf/scorecard-action) (2 weeks ago)
 - [:seedling: Bump scorecard to v5.7.0](https://github.com/ossf/scorecard-action/pull/1746) on [ossf/scorecard-action](https://github.com/ossf/scorecard-action) (2 weeks ago)
-- [:book: Drop flaky links from documentation](https://github.com/ossf/scorecard/pull/5480) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 weeks ago)
-- [:seedling: Check doc links with lychee on PRs and weekly](https://github.com/ossf/scorecard/pull/5478) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 weeks ago)
+- [:book: Drop flaky links from documentation](https://github.com/ossf/scorecard/pull/5480) on [ossf/scorecard](https://github.com/ossf/scorecard) (3 weeks ago)
+- [:seedling: Check doc links with lychee on PRs and weekly](https://github.com/ossf/scorecard/pull/5478) on [ossf/scorecard](https://github.com/ossf/scorecard) (3 weeks ago)
 
 #### ⭐ Recent Stars
 
-- [ossf/criticality_score](https://github.com/ossf/criticality_score) - Gives criticality score for an open source project (3 days ago)
+- [ossf/criticality_score](https://github.com/ossf/criticality_score) - Gives criticality score for an open source project (4 days ago)
 - [kaspernissen/flickr-find-me](https://github.com/kaspernissen/flickr-find-me) - Find yourself in a Flickr album and download the originals. Face matching runs locally. (1 week ago)
 - [github/lever](https://github.com/github/lever) - Copilot skills for building feedback loops, delegating safely, and moving repeatable work into automations. (1 month ago)
 - [policylabs/ampel](https://github.com/policylabs/ampel) - 🔴🟡🟢 The Amazing Multipurpose Policy Engine (and L) (1 month ago)
