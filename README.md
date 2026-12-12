@@ -8,7 +8,7 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [ossf/scorecard](https://github.com/ossf/scorecard) - OpenSSF Scorecard - Security health metrics for Open Source (3 days ago)
+- [ossf/scorecard](https://github.com/ossf/scorecard) - OpenSSF Scorecard - Security health metrics for Open Source (4 days ago)
 - [bloomberg-science/reasoning-for-retrieval](https://github.com/bloomberg-science/reasoning-for-retrieval) - Code and data for &#34;Retrieval for Reasoning or Reasoning for Retrieval: A Legal Case&#34; (EACL 2027) (1 week ago)
 - [kubernetes/community](https://github.com/kubernetes/community) - Kubernetes Community Documentation (2 weeks ago)
 - [justaugustus/setlist](https://github.com/justaugustus/setlist) - Talks and demos by Stephen Augustus (2 weeks ago)
@@ -21,7 +21,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [curl/curl](https://github.com/curl/curl) ([curl-8_24_0](https://github.com/curl/curl/releases/tag/curl-8_24_0), 2 days ago) - A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features
+- [curl/curl](https://github.com/curl/curl) ([curl-8_24_0](https://github.com/curl/curl/releases/tag/curl-8_24_0), 3 days ago) - A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features
 - [bloomberg/kafka-monitor](https://github.com/bloomberg/kafka-monitor) ([3.0.2](https://github.com/bloomberg/kafka-monitor/releases/tag/3.0.2), 1 week ago) - Bloomberg&#39;s maintained fork of kafka-monitor (originally by LinkedIn)
 - [ossf/allstar](https://github.com/ossf/allstar) ([v4.7](https://github.com/ossf/allstar/releases/tag/v4.7), 3 weeks ago) - GitHub App to set and enforce security policies
 - [ossf/scorecard-action](https://github.com/ossf/scorecard-action) ([v2.6.0](https://github.com/ossf/scorecard-action/releases/tag/v2.6.0), 3 weeks ago) - Official GitHub Action for OpenSSF Scorecard.
@@ -47,11 +47,11 @@
 
 #### ⭐ Recent Stars
 
-- [bagder/FOSDEM](https://github.com/bagder/FOSDEM) - Advice for FOSDEM attendees (2 days ago)
-- [ossf/criticality_score](https://github.com/ossf/criticality_score) - Gives criticality score for an open source project (6 days ago)
-- [kaspernissen/flickr-find-me](https://github.com/kaspernissen/flickr-find-me) - Find yourself in a Flickr album and download the originals. Face matching runs locally. (1 week ago)
+- [bagder/FOSDEM](https://github.com/bagder/FOSDEM) - Advice for FOSDEM attendees (3 days ago)
+- [ossf/criticality_score](https://github.com/ossf/criticality_score) - Gives criticality score for an open source project (1 week ago)
+- [kaspernissen/flickr-find-me](https://github.com/kaspernissen/flickr-find-me) - Find yourself in a Flickr album and download the originals. Face matching runs locally. (2 weeks ago)
 - [github/lever](https://github.com/github/lever) - Copilot skills for building feedback loops, delegating safely, and moving repeatable work into automations. (1 month ago)
-- [policylabs/ampel](https://github.com/policylabs/ampel) - 🔴🟡🟢 The Amazing Multipurpose Policy Engine (and L) (1 month ago)
+- [policylabs/ampel](https://github.com/policylabs/ampel) - 🔴🟡🟢 The Amazing Multipurpose Policy Engine (and L) (2 months ago)
 - [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) - claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development. (2 months ago)
 - [karpathy/autoresearch](https://github.com/karpathy/autoresearch) - AI agents running research on single-GPU nanochat training automatically (2 months ago)
 - [GeauxJD/newsletter-bot](https://github.com/GeauxJD/newsletter-bot) - Collects updates from OpenSSF meetings and projects to generate a Community Newsletter. (2 months ago)
