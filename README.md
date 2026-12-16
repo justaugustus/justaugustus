@@ -34,16 +34,16 @@
 
 #### 🔨 My recent Pull Requests
 
+- [SIG Release: Update leadership](https://github.com/kubernetes/website/pull/61179) on [kubernetes/website](https://github.com/kubernetes/website) (today)
+- [SIG Release: Update leadership](https://github.com/kubernetes/test-infra/pull/38484) on [kubernetes/test-infra](https://github.com/kubernetes/test-infra) (today)
+- [SIG Release: Update leadership](https://github.com/kubernetes/enhancements/pull/6587) on [kubernetes/enhancements](https://github.com/kubernetes/enhancements) (today)
+- [SIG Release: Update leadership](https://github.com/kubernetes/sig-release/pull/3161) on [kubernetes/sig-release](https://github.com/kubernetes/sig-release) (today)
+- [SIG Release: Update leadership](https://github.com/kubernetes/k8s.io/pull/10339) on [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) (today)
+- [SIG Release: Update leadership](https://github.com/kubernetes/org/pull/6915) on [kubernetes/org](https://github.com/kubernetes/org) (today)
 - [SIG Release: Update leadership](https://github.com/kubernetes/community/pull/9283) on [kubernetes/community](https://github.com/kubernetes/community) (1 week ago)
 - [:sparkles: Evaluate more OSPS Level 1 requirements](https://github.com/ossf/scorecard/pull/5520) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 weeks ago)
 - [build(deps): bump github.com/ossf/scorecard/v5 to v5.7.0](https://github.com/ossf/allstar/pull/934) on [ossf/allstar](https://github.com/ossf/allstar) (3 weeks ago)
 - [deps: Update `ossf/scorecard` to v5.7.0](https://github.com/ossf/scorecard-infra/pull/167) on [ossf/scorecard-infra](https://github.com/ossf/scorecard-infra) (3 weeks ago)
-- [:seedling: Bump ossf/scorecard-action to v2.6.0](https://github.com/ossf/scorecard/pull/5488) on [ossf/scorecard](https://github.com/ossf/scorecard) (3 weeks ago)
-- [:book: Point getting started at the v2.6.0 example workflows](https://github.com/ossf/scorecard-action/pull/1750) on [ossf/scorecard-action](https://github.com/ossf/scorecard-action) (3 weeks ago)
-- [:seedling: Bump action tag for v2.6.0 release](https://github.com/ossf/scorecard-action/pull/1749) on [ossf/scorecard-action](https://github.com/ossf/scorecard-action) (3 weeks ago)
-- [:seedling: Bump scorecard to v5.7.0](https://github.com/ossf/scorecard-action/pull/1746) on [ossf/scorecard-action](https://github.com/ossf/scorecard-action) (3 weeks ago)
-- [:book: Drop flaky links from documentation](https://github.com/ossf/scorecard/pull/5480) on [ossf/scorecard](https://github.com/ossf/scorecard) (4 weeks ago)
-- [:seedling: Check doc links with lychee on PRs and weekly](https://github.com/ossf/scorecard/pull/5478) on [ossf/scorecard](https://github.com/ossf/scorecard) (4 weeks ago)
 
 #### ⭐ Recent Stars
 
