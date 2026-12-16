@@ -21,8 +21,8 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [bloomberg/kafka-monitor](https://github.com/bloomberg/kafka-monitor) ([3.0.3](https://github.com/bloomberg/kafka-monitor/releases/tag/3.0.3), today) - Bloomberg&#39;s maintained fork of kafka-monitor (originally by LinkedIn)
 - [curl/curl](https://github.com/curl/curl) ([curl-8_24_0](https://github.com/curl/curl/releases/tag/curl-8_24_0), 1 week ago) - A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features
-- [bloomberg/kafka-monitor](https://github.com/bloomberg/kafka-monitor) ([3.0.2](https://github.com/bloomberg/kafka-monitor/releases/tag/3.0.2), 2 weeks ago) - Bloomberg&#39;s maintained fork of kafka-monitor (originally by LinkedIn)
 - [ossf/allstar](https://github.com/ossf/allstar) ([v4.7](https://github.com/ossf/allstar/releases/tag/v4.7), 3 weeks ago) - GitHub App to set and enforce security policies
 - [ossf/scorecard-action](https://github.com/ossf/scorecard-action) ([v2.6.0](https://github.com/ossf/scorecard-action/releases/tag/v2.6.0), 3 weeks ago) - Official GitHub Action for OpenSSF Scorecard.
 - [ossf/scorecard](https://github.com/ossf/scorecard) ([v5.7.0](https://github.com/ossf/scorecard/releases/tag/v5.7.0), 3 weeks ago) - OpenSSF Scorecard - Security health metrics for Open Source
