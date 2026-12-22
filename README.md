@@ -8,7 +8,7 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [ossf/scorecard](https://github.com/ossf/scorecard) - OpenSSF Scorecard - Security health metrics for Open Source (2 weeks ago)
+- [ossf/scorecard](https://github.com/ossf/scorecard) - OpenSSF Scorecard - Security health metrics for Open Source (today)
 - [bloomberg-science/reasoning-for-retrieval](https://github.com/bloomberg-science/reasoning-for-retrieval) - Code and data for &#34;Retrieval for Reasoning or Reasoning for Retrieval: A Legal Case&#34; (EACL 2027) (3 weeks ago)
 - [kubernetes/community](https://github.com/kubernetes/community) - Kubernetes Community Documentation (3 weeks ago)
 - [justaugustus/setlist](https://github.com/justaugustus/setlist) - Talks and demos by Stephen Augustus (4 weeks ago)
@@ -34,6 +34,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [:seedling: e2e/ci-tests: Move merge fixture to `ossf-tests`](https://github.com/ossf/scorecard/pull/5583) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
 - [SIG Release: Update leadership](https://github.com/kubernetes/website/pull/61179) on [kubernetes/website](https://github.com/kubernetes/website) (6 days ago)
 - [SIG Release: Update leadership](https://github.com/kubernetes/test-infra/pull/38484) on [kubernetes/test-infra](https://github.com/kubernetes/test-infra) (6 days ago)
 - [SIG Release: Update leadership](https://github.com/kubernetes/enhancements/pull/6587) on [kubernetes/enhancements](https://github.com/kubernetes/enhancements) (6 days ago)
@@ -43,7 +44,6 @@
 - [SIG Release: Update leadership](https://github.com/kubernetes/community/pull/9283) on [kubernetes/community](https://github.com/kubernetes/community) (2 weeks ago)
 - [:sparkles: Evaluate more OSPS Level 1 requirements](https://github.com/ossf/scorecard/pull/5520) on [ossf/scorecard](https://github.com/ossf/scorecard) (3 weeks ago)
 - [build(deps): bump github.com/ossf/scorecard/v5 to v5.7.0](https://github.com/ossf/allstar/pull/934) on [ossf/allstar](https://github.com/ossf/allstar) (1 month ago)
-- [deps: Update `ossf/scorecard` to v5.7.0](https://github.com/ossf/scorecard-infra/pull/167) on [ossf/scorecard-infra](https://github.com/ossf/scorecard-infra) (1 month ago)
 
 #### ⭐ Recent Stars
 
