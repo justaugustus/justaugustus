@@ -8,9 +8,9 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [ossf/scorecard](https://github.com/ossf/scorecard) - OpenSSF Scorecard - Security health metrics for Open Source (2 days ago)
+- [ossf/scorecard](https://github.com/ossf/scorecard) - OpenSSF Scorecard - Security health metrics for Open Source (3 days ago)
 - [bloomberg-science/reasoning-for-retrieval](https://github.com/bloomberg-science/reasoning-for-retrieval) - Code and data for &#34;Retrieval for Reasoning or Reasoning for Retrieval: A Legal Case&#34; (EACL 2027) (3 weeks ago)
-- [kubernetes/community](https://github.com/kubernetes/community) - Kubernetes Community Documentation (4 weeks ago)
+- [kubernetes/community](https://github.com/kubernetes/community) - Kubernetes Community Documentation (1 month ago)
 - [justaugustus/setlist](https://github.com/justaugustus/setlist) - Talks and demos by Stephen Augustus (1 month ago)
 - [ossf/scorecard-action](https://github.com/ossf/scorecard-action) - Official GitHub Action for OpenSSF Scorecard. (1 month ago)
 - [ossf/scorecard-infra](https://github.com/ossf/scorecard-infra) - OpenSSF Scorecard infrastructure (1 month ago)
@@ -21,8 +21,8 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [darnitdevorg/darnit](https://github.com/darnitdevorg/darnit) ([v0.2.0](https://github.com/darnitdevorg/darnit/releases/tag/v0.2.0), today) - Darnit is a pluggable security and compliance auditing framework for software projects, featuring automated remediation, cryptographic attestations and MCP integration for AI-powered workflows.
-- [bloomberg/kafka-monitor](https://github.com/bloomberg/kafka-monitor) ([3.0.4](https://github.com/bloomberg/kafka-monitor/releases/tag/3.0.4), 1 day ago) - Bloomberg&#39;s maintained fork of kafka-monitor (originally by LinkedIn)
+- [darnitdevorg/darnit](https://github.com/darnitdevorg/darnit) ([v0.2.0](https://github.com/darnitdevorg/darnit/releases/tag/v0.2.0), 1 day ago) - Darnit is a pluggable security and compliance auditing framework for software projects, featuring automated remediation, cryptographic attestations and MCP integration for AI-powered workflows.
+- [bloomberg/kafka-monitor](https://github.com/bloomberg/kafka-monitor) ([3.0.4](https://github.com/bloomberg/kafka-monitor/releases/tag/3.0.4), 2 days ago) - Bloomberg&#39;s maintained fork of kafka-monitor (originally by LinkedIn)
 - [curl/curl](https://github.com/curl/curl) ([curl-8_24_0](https://github.com/curl/curl/releases/tag/curl-8_24_0), 2 weeks ago) - A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features
 - [ossf/allstar](https://github.com/ossf/allstar) ([v4.7](https://github.com/ossf/allstar/releases/tag/v4.7), 1 month ago) - GitHub App to set and enforce security policies
 - [ossf/scorecard-action](https://github.com/ossf/scorecard-action) ([v2.6.0](https://github.com/ossf/scorecard-action/releases/tag/v2.6.0), 1 month ago) - Official GitHub Action for OpenSSF Scorecard.
@@ -34,15 +34,15 @@
 
 #### 🔨 My recent Pull Requests
 
-- [:seedling: e2e/ci-tests: Move merge fixture to `ossf-tests`](https://github.com/ossf/scorecard/pull/5583) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 days ago)
+- [:seedling: e2e/ci-tests: Move merge fixture to `ossf-tests`](https://github.com/ossf/scorecard/pull/5583) on [ossf/scorecard](https://github.com/ossf/scorecard) (3 days ago)
 - [SIG Release: Update leadership](https://github.com/kubernetes/website/pull/61179) on [kubernetes/website](https://github.com/kubernetes/website) (1 week ago)
 - [SIG Release: Update leadership](https://github.com/kubernetes/test-infra/pull/38484) on [kubernetes/test-infra](https://github.com/kubernetes/test-infra) (1 week ago)
 - [SIG Release: Update leadership](https://github.com/kubernetes/enhancements/pull/6587) on [kubernetes/enhancements](https://github.com/kubernetes/enhancements) (1 week ago)
 - [SIG Release: Update leadership](https://github.com/kubernetes/sig-release/pull/3161) on [kubernetes/sig-release](https://github.com/kubernetes/sig-release) (1 week ago)
 - [SIG Release: Update leadership](https://github.com/kubernetes/k8s.io/pull/10339) on [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) (1 week ago)
 - [SIG Release: Update leadership](https://github.com/kubernetes/org/pull/6915) on [kubernetes/org](https://github.com/kubernetes/org) (1 week ago)
-- [SIG Release: Update leadership](https://github.com/kubernetes/community/pull/9283) on [kubernetes/community](https://github.com/kubernetes/community) (2 weeks ago)
-- [:sparkles: Evaluate more OSPS Level 1 requirements](https://github.com/ossf/scorecard/pull/5520) on [ossf/scorecard](https://github.com/ossf/scorecard) (3 weeks ago)
+- [SIG Release: Update leadership](https://github.com/kubernetes/community/pull/9283) on [kubernetes/community](https://github.com/kubernetes/community) (3 weeks ago)
+- [:sparkles: Evaluate more OSPS Level 1 requirements](https://github.com/ossf/scorecard/pull/5520) on [ossf/scorecard](https://github.com/ossf/scorecard) (4 weeks ago)
 - [build(deps): bump github.com/ossf/scorecard/v5 to v5.7.0](https://github.com/ossf/allstar/pull/934) on [ossf/allstar](https://github.com/ossf/allstar) (1 month ago)
 
 #### ⭐ Recent Stars
