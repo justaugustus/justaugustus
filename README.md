@@ -8,7 +8,7 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [ossf/scorecard](https://github.com/ossf/scorecard) - OpenSSF Scorecard - Security health metrics for Open Source (3 days ago)
+- [ossf/scorecard](https://github.com/ossf/scorecard) - OpenSSF Scorecard - Security health metrics for Open Source (4 days ago)
 - [bloomberg-science/reasoning-for-retrieval](https://github.com/bloomberg-science/reasoning-for-retrieval) - Code and data for &#34;Retrieval for Reasoning or Reasoning for Retrieval: A Legal Case&#34; (EACL 2027) (3 weeks ago)
 - [kubernetes/community](https://github.com/kubernetes/community) - Kubernetes Community Documentation (1 month ago)
 - [justaugustus/setlist](https://github.com/justaugustus/setlist) - Talks and demos by Stephen Augustus (1 month ago)
@@ -21,9 +21,9 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [bloomberg/causal-ts](https://github.com/bloomberg/causal-ts) ([v0.29.0](https://github.com/bloomberg/causal-ts/releases/tag/v0.29.0), today) - Causal discovery (structure learning) for stationary and nonstationary multivariate time series in Python.
-- [darnitdevorg/darnit](https://github.com/darnitdevorg/darnit) ([v0.2.0](https://github.com/darnitdevorg/darnit/releases/tag/v0.2.0), 1 day ago) - Darnit is a pluggable security and compliance auditing framework for software projects, featuring automated remediation, cryptographic attestations and MCP integration for AI-powered workflows.
-- [bloomberg/kafka-monitor](https://github.com/bloomberg/kafka-monitor) ([3.0.4](https://github.com/bloomberg/kafka-monitor/releases/tag/3.0.4), 2 days ago) - Bloomberg&#39;s maintained fork of kafka-monitor (originally by LinkedIn)
+- [bloomberg/causal-ts](https://github.com/bloomberg/causal-ts) ([v0.29.0](https://github.com/bloomberg/causal-ts/releases/tag/v0.29.0), 1 day ago) - Causal discovery (structure learning) for stationary and nonstationary multivariate time series in Python.
+- [darnitdevorg/darnit](https://github.com/darnitdevorg/darnit) ([v0.2.0](https://github.com/darnitdevorg/darnit/releases/tag/v0.2.0), 2 days ago) - Darnit is a pluggable security and compliance auditing framework for software projects, featuring automated remediation, cryptographic attestations and MCP integration for AI-powered workflows.
+- [bloomberg/kafka-monitor](https://github.com/bloomberg/kafka-monitor) ([3.0.4](https://github.com/bloomberg/kafka-monitor/releases/tag/3.0.4), 3 days ago) - Bloomberg&#39;s maintained fork of kafka-monitor (originally by LinkedIn)
 - [curl/curl](https://github.com/curl/curl) ([curl-8_24_0](https://github.com/curl/curl/releases/tag/curl-8_24_0), 2 weeks ago) - A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features
 - [ossf/allstar](https://github.com/ossf/allstar) ([v4.7](https://github.com/ossf/allstar/releases/tag/v4.7), 1 month ago) - GitHub App to set and enforce security policies
 - [ossf/scorecard-action](https://github.com/ossf/scorecard-action) ([v2.6.0](https://github.com/ossf/scorecard-action/releases/tag/v2.6.0), 1 month ago) - Official GitHub Action for OpenSSF Scorecard.
@@ -34,7 +34,7 @@
 
 #### 🔨 My recent Pull Requests
 
-- [:seedling: e2e/ci-tests: Move merge fixture to `ossf-tests`](https://github.com/ossf/scorecard/pull/5583) on [ossf/scorecard](https://github.com/ossf/scorecard) (3 days ago)
+- [:seedling: e2e/ci-tests: Move merge fixture to `ossf-tests`](https://github.com/ossf/scorecard/pull/5583) on [ossf/scorecard](https://github.com/ossf/scorecard) (4 days ago)
 - [SIG Release: Update leadership](https://github.com/kubernetes/website/pull/61179) on [kubernetes/website](https://github.com/kubernetes/website) (1 week ago)
 - [SIG Release: Update leadership](https://github.com/kubernetes/test-infra/pull/38484) on [kubernetes/test-infra](https://github.com/kubernetes/test-infra) (1 week ago)
 - [SIG Release: Update leadership](https://github.com/kubernetes/enhancements/pull/6587) on [kubernetes/enhancements](https://github.com/kubernetes/enhancements) (1 week ago)
@@ -48,8 +48,8 @@
 #### ⭐ Recent Stars
 
 - [bagder/FOSDEM](https://github.com/bagder/FOSDEM) - Advice for FOSDEM attendees (2 weeks ago)
-- [ossf/criticality_score](https://github.com/ossf/criticality_score) - Gives criticality score for an open source project (2 weeks ago)
-- [kaspernissen/flickr-find-me](https://github.com/kaspernissen/flickr-find-me) - Find yourself in a Flickr album and download the originals. Face matching runs locally. (3 weeks ago)
+- [ossf/criticality_score](https://github.com/ossf/criticality_score) - Gives criticality score for an open source project (3 weeks ago)
+- [kaspernissen/flickr-find-me](https://github.com/kaspernissen/flickr-find-me) - Find yourself in a Flickr album and download the originals. Face matching runs locally. (4 weeks ago)
 - [github/lever](https://github.com/github/lever) - Copilot skills for building feedback loops, delegating safely, and moving repeatable work into automations. (1 month ago)
 - [policylabs/ampel](https://github.com/policylabs/ampel) - 🔴🟡🟢 The Amazing Multipurpose Policy Engine (and L) (2 months ago)
 - [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) - claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development. (3 months ago)
