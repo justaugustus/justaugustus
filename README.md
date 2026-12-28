@@ -8,7 +8,7 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [ossf/scorecard](https://github.com/ossf/scorecard) - OpenSSF Scorecard - Security health metrics for Open Source (6 days ago)
+- [ossf/scorecard](https://github.com/ossf/scorecard) - OpenSSF Scorecard - Security health metrics for Open Source (today)
 - [bloomberg-science/reasoning-for-retrieval](https://github.com/bloomberg-science/reasoning-for-retrieval) - Code and data for &#34;Retrieval for Reasoning or Reasoning for Retrieval: A Legal Case&#34; (EACL 2027) (3 weeks ago)
 - [kubernetes/community](https://github.com/kubernetes/community) - Kubernetes Community Documentation (1 month ago)
 - [justaugustus/setlist](https://github.com/justaugustus/setlist) - Talks and demos by Stephen Augustus (1 month ago)
@@ -34,6 +34,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [:sparkles: Report checks skipped for the repository type](https://github.com/ossf/scorecard/pull/5595) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
 - [:seedling: e2e/ci-tests: Move merge fixture to `ossf-tests`](https://github.com/ossf/scorecard/pull/5583) on [ossf/scorecard](https://github.com/ossf/scorecard) (6 days ago)
 - [SIG Release: Update leadership](https://github.com/kubernetes/website/pull/61179) on [kubernetes/website](https://github.com/kubernetes/website) (1 week ago)
 - [SIG Release: Update leadership](https://github.com/kubernetes/test-infra/pull/38484) on [kubernetes/test-infra](https://github.com/kubernetes/test-infra) (1 week ago)
@@ -43,7 +44,6 @@
 - [SIG Release: Update leadership](https://github.com/kubernetes/org/pull/6915) on [kubernetes/org](https://github.com/kubernetes/org) (1 week ago)
 - [SIG Release: Update leadership](https://github.com/kubernetes/community/pull/9283) on [kubernetes/community](https://github.com/kubernetes/community) (3 weeks ago)
 - [:sparkles: Evaluate more OSPS Level 1 requirements](https://github.com/ossf/scorecard/pull/5520) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 month ago)
-- [build(deps): bump github.com/ossf/scorecard/v5 to v5.7.0](https://github.com/ossf/allstar/pull/934) on [ossf/allstar](https://github.com/ossf/allstar) (1 month ago)
 
 #### ⭐ Recent Stars
 
