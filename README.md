@@ -34,6 +34,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [:seedling: Add a contract suite for every remote forge client](https://github.com/ossf/scorecard/pull/5602) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
 - [:book: Generate the README check table&#39;s support columns](https://github.com/ossf/scorecard/pull/5601) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
 - [:seedling: Declare check support per repository type in Go](https://github.com/ossf/scorecard/pull/5600) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
 - [:sparkles: Give each forge a support tier](https://github.com/ossf/scorecard/pull/5599) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
@@ -43,7 +44,6 @@
 - [:sparkles: Report checks skipped for the repository type](https://github.com/ossf/scorecard/pull/5595) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
 - [:seedling: e2e/ci-tests: Move merge fixture to `ossf-tests`](https://github.com/ossf/scorecard/pull/5583) on [ossf/scorecard](https://github.com/ossf/scorecard) (6 days ago)
 - [SIG Release: Update leadership](https://github.com/kubernetes/website/pull/61179) on [kubernetes/website](https://github.com/kubernetes/website) (1 week ago)
-- [SIG Release: Update leadership](https://github.com/kubernetes/test-infra/pull/38484) on [kubernetes/test-infra](https://github.com/kubernetes/test-infra) (1 week ago)
 
 #### ⭐ Recent Stars
 
