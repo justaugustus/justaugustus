@@ -34,6 +34,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [:warning: Require `GL_HOST` for self-hosted GitLab hosts](https://github.com/ossf/scorecard/pull/5596) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
 - [:sparkles: Report checks skipped for the repository type](https://github.com/ossf/scorecard/pull/5595) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
 - [:seedling: e2e/ci-tests: Move merge fixture to `ossf-tests`](https://github.com/ossf/scorecard/pull/5583) on [ossf/scorecard](https://github.com/ossf/scorecard) (6 days ago)
 - [SIG Release: Update leadership](https://github.com/kubernetes/website/pull/61179) on [kubernetes/website](https://github.com/kubernetes/website) (1 week ago)
@@ -43,7 +44,6 @@
 - [SIG Release: Update leadership](https://github.com/kubernetes/k8s.io/pull/10339) on [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) (1 week ago)
 - [SIG Release: Update leadership](https://github.com/kubernetes/org/pull/6915) on [kubernetes/org](https://github.com/kubernetes/org) (1 week ago)
 - [SIG Release: Update leadership](https://github.com/kubernetes/community/pull/9283) on [kubernetes/community](https://github.com/kubernetes/community) (3 weeks ago)
-- [:sparkles: Evaluate more OSPS Level 1 requirements](https://github.com/ossf/scorecard/pull/5520) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 month ago)
 
 #### ⭐ Recent Stars
 
