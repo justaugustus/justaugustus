@@ -34,16 +34,16 @@
 
 #### 🔨 My recent Pull Requests
 
+- [:book: Generate the README check table&#39;s support columns](https://github.com/ossf/scorecard/pull/5601) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
+- [:seedling: Declare check support per repository type in Go](https://github.com/ossf/scorecard/pull/5600) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
+- [:sparkles: Give each forge a support tier](https://github.com/ossf/scorecard/pull/5599) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
+- [:bug: Read files at the reported commit when scanning HEAD](https://github.com/ossf/scorecard/pull/5598) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
+- [:seedling: Resolve repositories through one forge registry](https://github.com/ossf/scorecard/pull/5597) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
 - [:warning: Require `GL_HOST` for self-hosted GitLab hosts](https://github.com/ossf/scorecard/pull/5596) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
 - [:sparkles: Report checks skipped for the repository type](https://github.com/ossf/scorecard/pull/5595) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
 - [:seedling: e2e/ci-tests: Move merge fixture to `ossf-tests`](https://github.com/ossf/scorecard/pull/5583) on [ossf/scorecard](https://github.com/ossf/scorecard) (6 days ago)
 - [SIG Release: Update leadership](https://github.com/kubernetes/website/pull/61179) on [kubernetes/website](https://github.com/kubernetes/website) (1 week ago)
 - [SIG Release: Update leadership](https://github.com/kubernetes/test-infra/pull/38484) on [kubernetes/test-infra](https://github.com/kubernetes/test-infra) (1 week ago)
-- [SIG Release: Update leadership](https://github.com/kubernetes/enhancements/pull/6587) on [kubernetes/enhancements](https://github.com/kubernetes/enhancements) (1 week ago)
-- [SIG Release: Update leadership](https://github.com/kubernetes/sig-release/pull/3161) on [kubernetes/sig-release](https://github.com/kubernetes/sig-release) (1 week ago)
-- [SIG Release: Update leadership](https://github.com/kubernetes/k8s.io/pull/10339) on [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) (1 week ago)
-- [SIG Release: Update leadership](https://github.com/kubernetes/org/pull/6915) on [kubernetes/org](https://github.com/kubernetes/org) (1 week ago)
-- [SIG Release: Update leadership](https://github.com/kubernetes/community/pull/9283) on [kubernetes/community](https://github.com/kubernetes/community) (3 weeks ago)
 
 #### ⭐ Recent Stars
 
