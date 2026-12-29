@@ -34,6 +34,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [:bug: Handle failed GitLab archive downloads](https://github.com/ossf/scorecard/pull/5606) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
 - [:seedling: Check that the first listed commit is the pinned one](https://github.com/ossf/scorecard/pull/5605) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
 - [:seedling: Add download-failure cases to the client contract suite](https://github.com/ossf/scorecard/pull/5603) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
 - [:seedling: Add a contract suite for every remote forge client](https://github.com/ossf/scorecard/pull/5602) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
@@ -43,7 +44,6 @@
 - [:bug: Read files at the reported commit when scanning HEAD](https://github.com/ossf/scorecard/pull/5598) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
 - [:seedling: Resolve repositories through one forge registry](https://github.com/ossf/scorecard/pull/5597) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
 - [:warning: Require `GL_HOST` for self-hosted GitLab hosts](https://github.com/ossf/scorecard/pull/5596) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
-- [:sparkles: Report checks skipped for the repository type](https://github.com/ossf/scorecard/pull/5595) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
 
 #### ⭐ Recent Stars
 
