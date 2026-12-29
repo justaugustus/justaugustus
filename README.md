@@ -8,7 +8,7 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [ossf/scorecard](https://github.com/ossf/scorecard) - OpenSSF Scorecard - Security health metrics for Open Source (1 day ago)
+- [ossf/scorecard](https://github.com/ossf/scorecard) - OpenSSF Scorecard - Security health metrics for Open Source (today)
 - [bloomberg-science/reasoning-for-retrieval](https://github.com/bloomberg-science/reasoning-for-retrieval) - Code and data for &#34;Retrieval for Reasoning or Reasoning for Retrieval: A Legal Case&#34; (EACL 2027) (4 weeks ago)
 - [kubernetes/community](https://github.com/kubernetes/community) - Kubernetes Community Documentation (1 month ago)
 - [justaugustus/setlist](https://github.com/justaugustus/setlist) - Talks and demos by Stephen Augustus (1 month ago)
@@ -34,6 +34,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [:seedling: Check that the first listed commit is the pinned one](https://github.com/ossf/scorecard/pull/5605) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
 - [:seedling: Add download-failure cases to the client contract suite](https://github.com/ossf/scorecard/pull/5603) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
 - [:seedling: Add a contract suite for every remote forge client](https://github.com/ossf/scorecard/pull/5602) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
 - [:book: Generate the README check table&#39;s support columns](https://github.com/ossf/scorecard/pull/5601) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
@@ -43,7 +44,6 @@
 - [:seedling: Resolve repositories through one forge registry](https://github.com/ossf/scorecard/pull/5597) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
 - [:warning: Require `GL_HOST` for self-hosted GitLab hosts](https://github.com/ossf/scorecard/pull/5596) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
 - [:sparkles: Report checks skipped for the repository type](https://github.com/ossf/scorecard/pull/5595) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
-- [:seedling: e2e/ci-tests: Move merge fixture to `ossf-tests`](https://github.com/ossf/scorecard/pull/5583) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 week ago)
 
 #### ⭐ Recent Stars
 
