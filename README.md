@@ -34,6 +34,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [:seedling: Add download-failure cases to the client contract suite](https://github.com/ossf/scorecard/pull/5603) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
 - [:seedling: Add a contract suite for every remote forge client](https://github.com/ossf/scorecard/pull/5602) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
 - [:book: Generate the README check table&#39;s support columns](https://github.com/ossf/scorecard/pull/5601) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
 - [:bug: Pin forge reads to the reported commit and gate checks per forge](https://github.com/ossf/scorecard/pull/5600) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
@@ -43,7 +44,6 @@
 - [:warning: Require `GL_HOST` for self-hosted GitLab hosts](https://github.com/ossf/scorecard/pull/5596) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
 - [:sparkles: Report checks skipped for the repository type](https://github.com/ossf/scorecard/pull/5595) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
 - [:seedling: e2e/ci-tests: Move merge fixture to `ossf-tests`](https://github.com/ossf/scorecard/pull/5583) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 week ago)
-- [SIG Release: Update leadership](https://github.com/kubernetes/website/pull/61179) on [kubernetes/website](https://github.com/kubernetes/website) (1 week ago)
 
 #### ⭐ Recent Stars
 
