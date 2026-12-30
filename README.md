@@ -34,16 +34,16 @@
 
 #### 🔨 My recent Pull Requests
 
-- [:seedling: Skip the GitHub e2e suites when TOKEN_TYPE is unset](https://github.com/ossf/scorecard/pull/5610) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
-- [:bug: List --org repositories from GH_HOST when it is set](https://github.com/ossf/scorecard/pull/5609) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
+- [Update TAC members for 2027](https://github.com/ossf/tac/pull/694) on [ossf/tac](https://github.com/ossf/tac) (today)
+- [EMERITUS.md: Add Marcela Melara](https://github.com/ossf/tac/pull/693) on [ossf/tac](https://github.com/ossf/tac) (today)
+- [:seedling: Skip the GitHub e2e suites when `TOKEN_TYPE` is unset](https://github.com/ossf/scorecard/pull/5610) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
+- [:bug: List `--org` repositories from `GH_HOST` when it is set](https://github.com/ossf/scorecard/pull/5609) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
 - [:bug: Remove unresolvable symlinks from git-mode checkouts](https://github.com/ossf/scorecard/pull/5608) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
 - [:seedling: Delete the probe `ecosystem.clients` field](https://github.com/ossf/scorecard/pull/5607) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
 - [:bug: Handle failed GitLab archive downloads](https://github.com/ossf/scorecard/pull/5606) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
 - [:seedling: Check that the first listed commit is the pinned one](https://github.com/ossf/scorecard/pull/5605) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
 - [:seedling: Add download-failure cases to the client contract suite](https://github.com/ossf/scorecard/pull/5603) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
 - [:seedling: Add a contract suite for every remote forge client](https://github.com/ossf/scorecard/pull/5602) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 days ago)
-- [:book: Generate the README check table&#39;s support columns](https://github.com/ossf/scorecard/pull/5601) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 days ago)
-- [:bug: Pin forge reads to the reported commit and gate checks per forge](https://github.com/ossf/scorecard/pull/5600) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 days ago)
 
 #### ⭐ Recent Stars
 
