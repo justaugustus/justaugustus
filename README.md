@@ -34,6 +34,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [:seedling: Skip the GitHub e2e suites when TOKEN_TYPE is unset](https://github.com/ossf/scorecard/pull/5610) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
 - [:bug: List --org repositories from GH_HOST when it is set](https://github.com/ossf/scorecard/pull/5609) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
 - [:bug: Remove unresolvable symlinks from git-mode checkouts](https://github.com/ossf/scorecard/pull/5608) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
 - [:seedling: Delete the probe `ecosystem.clients` field](https://github.com/ossf/scorecard/pull/5607) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
@@ -43,7 +44,6 @@
 - [:seedling: Add a contract suite for every remote forge client](https://github.com/ossf/scorecard/pull/5602) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 days ago)
 - [:book: Generate the README check table&#39;s support columns](https://github.com/ossf/scorecard/pull/5601) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 days ago)
 - [:bug: Pin forge reads to the reported commit and gate checks per forge](https://github.com/ossf/scorecard/pull/5600) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 days ago)
-- [:sparkles: Give each forge a support tier](https://github.com/ossf/scorecard/pull/5599) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 days ago)
 
 #### ⭐ Recent Stars
 
