@@ -8,7 +8,7 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [ossf/scorecard](https://github.com/ossf/scorecard) - OpenSSF Scorecard - Security health metrics for Open Source (today)
+- [ossf/scorecard](https://github.com/ossf/scorecard) - OpenSSF Scorecard - Security health metrics for Open Source (1 day ago)
 - [bloomberg-science/reasoning-for-retrieval](https://github.com/bloomberg-science/reasoning-for-retrieval) - Code and data for &#34;Retrieval for Reasoning or Reasoning for Retrieval: A Legal Case&#34; (EACL 2027) (4 weeks ago)
 - [kubernetes/community](https://github.com/kubernetes/community) - Kubernetes Community Documentation (1 month ago)
 - [justaugustus/setlist](https://github.com/justaugustus/setlist) - Talks and demos by Stephen Augustus (1 month ago)
@@ -21,10 +21,10 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [bloomberg/causal-ts](https://github.com/bloomberg/causal-ts) ([v0.29.0](https://github.com/bloomberg/causal-ts/releases/tag/v0.29.0), 4 days ago) - Causal discovery (structure learning) for stationary and nonstationary multivariate time series in Python.
-- [darnitdevorg/darnit](https://github.com/darnitdevorg/darnit) ([v0.2.0](https://github.com/darnitdevorg/darnit/releases/tag/v0.2.0), 5 days ago) - Darnit is a pluggable security and compliance auditing framework for software projects, featuring automated remediation, cryptographic attestations and MCP integration for AI-powered workflows.
-- [bloomberg/kafka-monitor](https://github.com/bloomberg/kafka-monitor) ([3.0.4](https://github.com/bloomberg/kafka-monitor/releases/tag/3.0.4), 6 days ago) - Bloomberg&#39;s maintained fork of kafka-monitor (originally by LinkedIn)
-- [curl/curl](https://github.com/curl/curl) ([curl-8_24_0](https://github.com/curl/curl/releases/tag/curl-8_24_0), 2 weeks ago) - A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features
+- [bloomberg/causal-ts](https://github.com/bloomberg/causal-ts) ([v0.29.0](https://github.com/bloomberg/causal-ts/releases/tag/v0.29.0), 5 days ago) - Causal discovery (structure learning) for stationary and nonstationary multivariate time series in Python.
+- [darnitdevorg/darnit](https://github.com/darnitdevorg/darnit) ([v0.2.0](https://github.com/darnitdevorg/darnit/releases/tag/v0.2.0), 6 days ago) - Darnit is a pluggable security and compliance auditing framework for software projects, featuring automated remediation, cryptographic attestations and MCP integration for AI-powered workflows.
+- [bloomberg/kafka-monitor](https://github.com/bloomberg/kafka-monitor) ([3.0.4](https://github.com/bloomberg/kafka-monitor/releases/tag/3.0.4), 1 week ago) - Bloomberg&#39;s maintained fork of kafka-monitor (originally by LinkedIn)
+- [curl/curl](https://github.com/curl/curl) ([curl-8_24_0](https://github.com/curl/curl/releases/tag/curl-8_24_0), 3 weeks ago) - A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features
 - [ossf/allstar](https://github.com/ossf/allstar) ([v4.7](https://github.com/ossf/allstar/releases/tag/v4.7), 1 month ago) - GitHub App to set and enforce security policies
 - [ossf/scorecard-action](https://github.com/ossf/scorecard-action) ([v2.6.0](https://github.com/ossf/scorecard-action/releases/tag/v2.6.0), 1 month ago) - Official GitHub Action for OpenSSF Scorecard.
 - [ossf/scorecard](https://github.com/ossf/scorecard) ([v5.7.0](https://github.com/ossf/scorecard/releases/tag/v5.7.0), 1 month ago) - OpenSSF Scorecard - Security health metrics for Open Source
@@ -34,20 +34,20 @@
 
 #### 🔨 My recent Pull Requests
 
-- [:seedling: Delete the probe `ecosystem.clients` field](https://github.com/ossf/scorecard/pull/5607) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
-- [:bug: Handle failed GitLab archive downloads](https://github.com/ossf/scorecard/pull/5606) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
-- [:seedling: Check that the first listed commit is the pinned one](https://github.com/ossf/scorecard/pull/5605) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
-- [:seedling: Add download-failure cases to the client contract suite](https://github.com/ossf/scorecard/pull/5603) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
-- [:seedling: Add a contract suite for every remote forge client](https://github.com/ossf/scorecard/pull/5602) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
-- [:book: Generate the README check table&#39;s support columns](https://github.com/ossf/scorecard/pull/5601) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
-- [:bug: Pin forge reads to the reported commit and gate checks per forge](https://github.com/ossf/scorecard/pull/5600) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
-- [:sparkles: Give each forge a support tier](https://github.com/ossf/scorecard/pull/5599) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
-- [:bug: Read files at the reported commit when scanning HEAD](https://github.com/ossf/scorecard/pull/5598) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
-- [:seedling: Resolve repositories through one forge registry](https://github.com/ossf/scorecard/pull/5597) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
+- [:bug: List --org repositories from GH_HOST when it is set](https://github.com/ossf/scorecard/pull/5609) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
+- [:bug: Remove unresolvable symlinks from git-mode checkouts](https://github.com/ossf/scorecard/pull/5608) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
+- [:seedling: Delete the probe `ecosystem.clients` field](https://github.com/ossf/scorecard/pull/5607) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
+- [:bug: Handle failed GitLab archive downloads](https://github.com/ossf/scorecard/pull/5606) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
+- [:seedling: Check that the first listed commit is the pinned one](https://github.com/ossf/scorecard/pull/5605) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
+- [:seedling: Add download-failure cases to the client contract suite](https://github.com/ossf/scorecard/pull/5603) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
+- [:seedling: Add a contract suite for every remote forge client](https://github.com/ossf/scorecard/pull/5602) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 days ago)
+- [:book: Generate the README check table&#39;s support columns](https://github.com/ossf/scorecard/pull/5601) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 days ago)
+- [:bug: Pin forge reads to the reported commit and gate checks per forge](https://github.com/ossf/scorecard/pull/5600) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 days ago)
+- [:sparkles: Give each forge a support tier](https://github.com/ossf/scorecard/pull/5599) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 days ago)
 
 #### ⭐ Recent Stars
 
-- [bagder/FOSDEM](https://github.com/bagder/FOSDEM) - Advice for FOSDEM attendees (2 weeks ago)
+- [bagder/FOSDEM](https://github.com/bagder/FOSDEM) - Advice for FOSDEM attendees (3 weeks ago)
 - [ossf/criticality_score](https://github.com/ossf/criticality_score) - Gives criticality score for an open source project (3 weeks ago)
 - [kaspernissen/flickr-find-me](https://github.com/kaspernissen/flickr-find-me) - Find yourself in a Flickr album and download the originals. Face matching runs locally. (1 month ago)
 - [github/lever](https://github.com/github/lever) - Copilot skills for building feedback loops, delegating safely, and moving repeatable work into automations. (1 month ago)
