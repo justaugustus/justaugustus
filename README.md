@@ -8,9 +8,9 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [ossf/tac](https://github.com/ossf/tac) - Technical Advisory Council (today)
-- [ossf/scorecard](https://github.com/ossf/scorecard) - OpenSSF Scorecard - Security health metrics for Open Source (1 day ago)
-- [bloomberg-science/reasoning-for-retrieval](https://github.com/bloomberg-science/reasoning-for-retrieval) - Code and data for &#34;Retrieval for Reasoning or Reasoning for Retrieval: A Legal Case&#34; (EACL 2027) (4 weeks ago)
+- [ossf/tac](https://github.com/ossf/tac) - Technical Advisory Council (1 day ago)
+- [ossf/scorecard](https://github.com/ossf/scorecard) - OpenSSF Scorecard - Security health metrics for Open Source (2 days ago)
+- [bloomberg-science/reasoning-for-retrieval](https://github.com/bloomberg-science/reasoning-for-retrieval) - Code and data for &#34;Retrieval for Reasoning or Reasoning for Retrieval: A Legal Case&#34; (EACL 2027) (1 month ago)
 - [kubernetes/community](https://github.com/kubernetes/community) - Kubernetes Community Documentation (1 month ago)
 - [justaugustus/setlist](https://github.com/justaugustus/setlist) - Talks and demos by Stephen Augustus (1 month ago)
 - [ossf/allstar](https://github.com/ossf/allstar) - GitHub App to set and enforce security policies (1 month ago)
@@ -21,8 +21,8 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [bloomberg/causal-ts](https://github.com/bloomberg/causal-ts) ([v0.29.0](https://github.com/bloomberg/causal-ts/releases/tag/v0.29.0), 5 days ago) - Causal discovery (structure learning) for stationary and nonstationary multivariate time series in Python.
-- [darnitdevorg/darnit](https://github.com/darnitdevorg/darnit) ([v0.2.0](https://github.com/darnitdevorg/darnit/releases/tag/v0.2.0), 6 days ago) - Darnit is a pluggable security and compliance auditing framework for software projects, featuring automated remediation, cryptographic attestations and MCP integration for AI-powered workflows.
+- [bloomberg/causal-ts](https://github.com/bloomberg/causal-ts) ([v0.29.0](https://github.com/bloomberg/causal-ts/releases/tag/v0.29.0), 6 days ago) - Causal discovery (structure learning) for stationary and nonstationary multivariate time series in Python.
+- [darnitdevorg/darnit](https://github.com/darnitdevorg/darnit) ([v0.2.0](https://github.com/darnitdevorg/darnit/releases/tag/v0.2.0), 1 week ago) - Darnit is a pluggable security and compliance auditing framework for software projects, featuring automated remediation, cryptographic attestations and MCP integration for AI-powered workflows.
 - [bloomberg/kafka-monitor](https://github.com/bloomberg/kafka-monitor) ([3.0.4](https://github.com/bloomberg/kafka-monitor/releases/tag/3.0.4), 1 week ago) - Bloomberg&#39;s maintained fork of kafka-monitor (originally by LinkedIn)
 - [curl/curl](https://github.com/curl/curl) ([curl-8_24_0](https://github.com/curl/curl/releases/tag/curl-8_24_0), 3 weeks ago) - A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features
 - [ossf/allstar](https://github.com/ossf/allstar) ([v4.7](https://github.com/ossf/allstar/releases/tag/v4.7), 1 month ago) - GitHub App to set and enforce security policies
@@ -34,29 +34,29 @@
 
 #### 🔨 My recent Pull Requests
 
-- [Update TAC members for 2027](https://github.com/ossf/tac/pull/694) on [ossf/tac](https://github.com/ossf/tac) (today)
-- [EMERITUS.md: Add Marcela Melara](https://github.com/ossf/tac/pull/693) on [ossf/tac](https://github.com/ossf/tac) (today)
-- [:seedling: Skip the GitHub e2e suites when `TOKEN_TYPE` is unset](https://github.com/ossf/scorecard/pull/5610) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
-- [:bug: List `--org` repositories from `GH_HOST` when it is set](https://github.com/ossf/scorecard/pull/5609) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
-- [:bug: Remove unresolvable symlinks from git-mode checkouts](https://github.com/ossf/scorecard/pull/5608) on [ossf/scorecard](https://github.com/ossf/scorecard) (today)
-- [:seedling: Delete the probe `ecosystem.clients` field](https://github.com/ossf/scorecard/pull/5607) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
-- [:bug: Handle failed GitLab archive downloads](https://github.com/ossf/scorecard/pull/5606) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
-- [:seedling: Check that the first listed commit is the pinned one](https://github.com/ossf/scorecard/pull/5605) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
-- [:seedling: Add download-failure cases to the client contract suite](https://github.com/ossf/scorecard/pull/5603) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
-- [:seedling: Add a contract suite for every remote forge client](https://github.com/ossf/scorecard/pull/5602) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 days ago)
+- [Update TAC members for 2027](https://github.com/ossf/tac/pull/694) on [ossf/tac](https://github.com/ossf/tac) (1 day ago)
+- [EMERITUS.md: Add Marcela Melara](https://github.com/ossf/tac/pull/693) on [ossf/tac](https://github.com/ossf/tac) (1 day ago)
+- [:seedling: Skip the GitHub e2e suites when `TOKEN_TYPE` is unset](https://github.com/ossf/scorecard/pull/5610) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
+- [:bug: List `--org` repositories from `GH_HOST` when it is set](https://github.com/ossf/scorecard/pull/5609) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
+- [:bug: Remove unresolvable symlinks from git-mode checkouts](https://github.com/ossf/scorecard/pull/5608) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
+- [:seedling: Delete the probe `ecosystem.clients` field](https://github.com/ossf/scorecard/pull/5607) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 days ago)
+- [:bug: Handle failed GitLab archive downloads](https://github.com/ossf/scorecard/pull/5606) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 days ago)
+- [:seedling: Check that the first listed commit is the pinned one](https://github.com/ossf/scorecard/pull/5605) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 days ago)
+- [:seedling: Add download-failure cases to the client contract suite](https://github.com/ossf/scorecard/pull/5603) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 days ago)
+- [:seedling: Add a contract suite for every remote forge client](https://github.com/ossf/scorecard/pull/5602) on [ossf/scorecard](https://github.com/ossf/scorecard) (3 days ago)
 
 #### ⭐ Recent Stars
 
 - [bagder/FOSDEM](https://github.com/bagder/FOSDEM) - Advice for FOSDEM attendees (3 weeks ago)
 - [ossf/criticality_score](https://github.com/ossf/criticality_score) - Gives criticality score for an open source project (3 weeks ago)
 - [kaspernissen/flickr-find-me](https://github.com/kaspernissen/flickr-find-me) - Find yourself in a Flickr album and download the originals. Face matching runs locally. (1 month ago)
-- [github/lever](https://github.com/github/lever) - Copilot skills for building feedback loops, delegating safely, and moving repeatable work into automations. (1 month ago)
+- [github/lever](https://github.com/github/lever) - Copilot skills for building feedback loops, delegating safely, and moving repeatable work into automations. (2 months ago)
 - [policylabs/ampel](https://github.com/policylabs/ampel) - 🔴🟡🟢 The Amazing Multipurpose Policy Engine (and L) (2 months ago)
 - [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) - claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development. (3 months ago)
 - [karpathy/autoresearch](https://github.com/karpathy/autoresearch) - AI agents running research on single-GPU nanochat training automatically (3 months ago)
 - [GeauxJD/newsletter-bot](https://github.com/GeauxJD/newsletter-bot) - Collects updates from OpenSSF meetings and projects to generate a Community Newsletter. (3 months ago)
 - [openvex/vexflow](https://github.com/openvex/vexflow) - A tool and framework to manage a vulnerability&#39;s assessment lifecycle through VEX. (3 months ago)
-- [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) - Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (&#43;50 more). Indexes session logs on disk, local MCP server, sub-ms search. (3 months ago)
+- [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) - Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (&#43;50 more). Indexes session logs on disk, local MCP server, sub-ms search. (4 months ago)
 
 
 
