@@ -8,8 +8,8 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [ossf/tac](https://github.com/ossf/tac) - Technical Advisory Council (1 day ago)
-- [ossf/scorecard](https://github.com/ossf/scorecard) - OpenSSF Scorecard - Security health metrics for Open Source (2 days ago)
+- [ossf/tac](https://github.com/ossf/tac) - Technical Advisory Council (2 days ago)
+- [ossf/scorecard](https://github.com/ossf/scorecard) - OpenSSF Scorecard - Security health metrics for Open Source (3 days ago)
 - [bloomberg-science/reasoning-for-retrieval](https://github.com/bloomberg-science/reasoning-for-retrieval) - Code and data for &#34;Retrieval for Reasoning or Reasoning for Retrieval: A Legal Case&#34; (EACL 2027) (1 month ago)
 - [kubernetes/community](https://github.com/kubernetes/community) - Kubernetes Community Documentation (1 month ago)
 - [justaugustus/setlist](https://github.com/justaugustus/setlist) - Talks and demos by Stephen Augustus (1 month ago)
@@ -21,29 +21,29 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [bloomberg/causal-ts](https://github.com/bloomberg/causal-ts) ([v0.29.0](https://github.com/bloomberg/causal-ts/releases/tag/v0.29.0), 6 days ago) - Causal discovery (structure learning) for stationary and nonstationary multivariate time series in Python.
+- [bloomberg/causal-ts](https://github.com/bloomberg/causal-ts) ([v0.29.0](https://github.com/bloomberg/causal-ts/releases/tag/v0.29.0), 1 week ago) - Causal discovery (structure learning) for stationary and nonstationary multivariate time series in Python.
 - [darnitdevorg/darnit](https://github.com/darnitdevorg/darnit) ([v0.2.0](https://github.com/darnitdevorg/darnit/releases/tag/v0.2.0), 1 week ago) - Darnit is a pluggable security and compliance auditing framework for software projects, featuring automated remediation, cryptographic attestations and MCP integration for AI-powered workflows.
 - [bloomberg/kafka-monitor](https://github.com/bloomberg/kafka-monitor) ([3.0.4](https://github.com/bloomberg/kafka-monitor/releases/tag/3.0.4), 1 week ago) - Bloomberg&#39;s maintained fork of kafka-monitor (originally by LinkedIn)
 - [curl/curl](https://github.com/curl/curl) ([curl-8_24_0](https://github.com/curl/curl/releases/tag/curl-8_24_0), 3 weeks ago) - A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features
 - [ossf/allstar](https://github.com/ossf/allstar) ([v4.7](https://github.com/ossf/allstar/releases/tag/v4.7), 1 month ago) - GitHub App to set and enforce security policies
 - [ossf/scorecard-action](https://github.com/ossf/scorecard-action) ([v2.6.0](https://github.com/ossf/scorecard-action/releases/tag/v2.6.0), 1 month ago) - Official GitHub Action for OpenSSF Scorecard.
 - [ossf/scorecard](https://github.com/ossf/scorecard) ([v5.7.0](https://github.com/ossf/scorecard/releases/tag/v5.7.0), 1 month ago) - OpenSSF Scorecard - Security health metrics for Open Source
-- [uwu-tools/baton](https://github.com/uwu-tools/baton) ([v0.1.0](https://github.com/uwu-tools/baton/releases/tag/v0.1.0), 1 month ago) - Track the follow-up work a change in one repository owes the others.
+- [uwu-tools/baton](https://github.com/uwu-tools/baton) ([v0.1.0](https://github.com/uwu-tools/baton/releases/tag/v0.1.0), 2 months ago) - Track the follow-up work a change in one repository owes the others.
 - [ossf/scorecard-webapp](https://github.com/ossf/scorecard-webapp) ([v1.0.19](https://github.com/ossf/scorecard-webapp/releases/tag/v1.0.19), 10 months ago) - Website and API for OpenSSF Scorecard
 - [kubernetes/sig-release](https://github.com/kubernetes/sig-release) ([v1.35-digital-artwork](https://github.com/kubernetes/sig-release/releases/tag/v1.35-digital-artwork), 1 year ago) - Repo for SIG release
 
 #### 🔨 My recent Pull Requests
 
-- [Update TAC members for 2027](https://github.com/ossf/tac/pull/694) on [ossf/tac](https://github.com/ossf/tac) (1 day ago)
-- [EMERITUS.md: Add Marcela Melara](https://github.com/ossf/tac/pull/693) on [ossf/tac](https://github.com/ossf/tac) (1 day ago)
-- [:seedling: Skip the GitHub e2e suites when `TOKEN_TYPE` is unset](https://github.com/ossf/scorecard/pull/5610) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
-- [:bug: List `--org` repositories from `GH_HOST` when it is set](https://github.com/ossf/scorecard/pull/5609) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
-- [:bug: Remove unresolvable symlinks from git-mode checkouts](https://github.com/ossf/scorecard/pull/5608) on [ossf/scorecard](https://github.com/ossf/scorecard) (1 day ago)
-- [:seedling: Delete the probe `ecosystem.clients` field](https://github.com/ossf/scorecard/pull/5607) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 days ago)
-- [:bug: Handle failed GitLab archive downloads](https://github.com/ossf/scorecard/pull/5606) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 days ago)
-- [:seedling: Check that the first listed commit is the pinned one](https://github.com/ossf/scorecard/pull/5605) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 days ago)
-- [:seedling: Add download-failure cases to the client contract suite](https://github.com/ossf/scorecard/pull/5603) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 days ago)
-- [:seedling: Add a contract suite for every remote forge client](https://github.com/ossf/scorecard/pull/5602) on [ossf/scorecard](https://github.com/ossf/scorecard) (3 days ago)
+- [Update TAC members for 2027](https://github.com/ossf/tac/pull/694) on [ossf/tac](https://github.com/ossf/tac) (2 days ago)
+- [EMERITUS.md: Add Marcela Melara](https://github.com/ossf/tac/pull/693) on [ossf/tac](https://github.com/ossf/tac) (2 days ago)
+- [:seedling: Skip the GitHub e2e suites when `TOKEN_TYPE` is unset](https://github.com/ossf/scorecard/pull/5610) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 days ago)
+- [:bug: List `--org` repositories from `GH_HOST` when it is set](https://github.com/ossf/scorecard/pull/5609) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 days ago)
+- [:bug: Remove unresolvable symlinks from git-mode checkouts](https://github.com/ossf/scorecard/pull/5608) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 days ago)
+- [:seedling: Delete the probe `ecosystem.clients` field](https://github.com/ossf/scorecard/pull/5607) on [ossf/scorecard](https://github.com/ossf/scorecard) (3 days ago)
+- [:bug: Handle failed GitLab archive downloads](https://github.com/ossf/scorecard/pull/5606) on [ossf/scorecard](https://github.com/ossf/scorecard) (3 days ago)
+- [:seedling: Check that the first listed commit is the pinned one](https://github.com/ossf/scorecard/pull/5605) on [ossf/scorecard](https://github.com/ossf/scorecard) (3 days ago)
+- [:seedling: Add download-failure cases to the client contract suite](https://github.com/ossf/scorecard/pull/5603) on [ossf/scorecard](https://github.com/ossf/scorecard) (3 days ago)
+- [:seedling: Add a contract suite for every remote forge client](https://github.com/ossf/scorecard/pull/5602) on [ossf/scorecard](https://github.com/ossf/scorecard) (4 days ago)
 
 #### ⭐ Recent Stars
 
