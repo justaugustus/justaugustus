@@ -8,8 +8,8 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [ossf/tac](https://github.com/ossf/tac) - Technical Advisory Council (2 days ago)
-- [ossf/scorecard](https://github.com/ossf/scorecard) - OpenSSF Scorecard - Security health metrics for Open Source (3 days ago)
+- [ossf/tac](https://github.com/ossf/tac) - Technical Advisory Council (3 days ago)
+- [ossf/scorecard](https://github.com/ossf/scorecard) - OpenSSF Scorecard - Security health metrics for Open Source (4 days ago)
 - [bloomberg-science/reasoning-for-retrieval](https://github.com/bloomberg-science/reasoning-for-retrieval) - Code and data for &#34;Retrieval for Reasoning or Reasoning for Retrieval: A Legal Case&#34; (EACL 2027) (1 month ago)
 - [kubernetes/community](https://github.com/kubernetes/community) - Kubernetes Community Documentation (1 month ago)
 - [justaugustus/setlist](https://github.com/justaugustus/setlist) - Talks and demos by Stephen Augustus (1 month ago)
@@ -34,21 +34,21 @@
 
 #### 🔨 My recent Pull Requests
 
-- [Update TAC members for 2027](https://github.com/ossf/tac/pull/694) on [ossf/tac](https://github.com/ossf/tac) (2 days ago)
-- [EMERITUS.md: Add Marcela Melara](https://github.com/ossf/tac/pull/693) on [ossf/tac](https://github.com/ossf/tac) (2 days ago)
-- [:seedling: Skip the GitHub e2e suites when `TOKEN_TYPE` is unset](https://github.com/ossf/scorecard/pull/5610) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 days ago)
-- [:bug: List `--org` repositories from `GH_HOST` when it is set](https://github.com/ossf/scorecard/pull/5609) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 days ago)
-- [:bug: Remove unresolvable symlinks from git-mode checkouts](https://github.com/ossf/scorecard/pull/5608) on [ossf/scorecard](https://github.com/ossf/scorecard) (2 days ago)
-- [:seedling: Delete the probe `ecosystem.clients` field](https://github.com/ossf/scorecard/pull/5607) on [ossf/scorecard](https://github.com/ossf/scorecard) (3 days ago)
-- [:bug: Handle failed GitLab archive downloads](https://github.com/ossf/scorecard/pull/5606) on [ossf/scorecard](https://github.com/ossf/scorecard) (3 days ago)
-- [:seedling: Check that the first listed commit is the pinned one](https://github.com/ossf/scorecard/pull/5605) on [ossf/scorecard](https://github.com/ossf/scorecard) (3 days ago)
-- [:seedling: Add download-failure cases to the client contract suite](https://github.com/ossf/scorecard/pull/5603) on [ossf/scorecard](https://github.com/ossf/scorecard) (3 days ago)
-- [:seedling: Add a contract suite for every remote forge client](https://github.com/ossf/scorecard/pull/5602) on [ossf/scorecard](https://github.com/ossf/scorecard) (4 days ago)
+- [Update TAC members for 2027](https://github.com/ossf/tac/pull/694) on [ossf/tac](https://github.com/ossf/tac) (3 days ago)
+- [EMERITUS.md: Add Marcela Melara](https://github.com/ossf/tac/pull/693) on [ossf/tac](https://github.com/ossf/tac) (3 days ago)
+- [:seedling: Skip the GitHub e2e suites when `TOKEN_TYPE` is unset](https://github.com/ossf/scorecard/pull/5610) on [ossf/scorecard](https://github.com/ossf/scorecard) (3 days ago)
+- [:bug: List `--org` repositories from `GH_HOST` when it is set](https://github.com/ossf/scorecard/pull/5609) on [ossf/scorecard](https://github.com/ossf/scorecard) (3 days ago)
+- [:bug: Remove unresolvable symlinks from git-mode checkouts](https://github.com/ossf/scorecard/pull/5608) on [ossf/scorecard](https://github.com/ossf/scorecard) (3 days ago)
+- [:seedling: Delete the probe `ecosystem.clients` field](https://github.com/ossf/scorecard/pull/5607) on [ossf/scorecard](https://github.com/ossf/scorecard) (4 days ago)
+- [:bug: Handle failed GitLab archive downloads](https://github.com/ossf/scorecard/pull/5606) on [ossf/scorecard](https://github.com/ossf/scorecard) (4 days ago)
+- [:seedling: Check that the first listed commit is the pinned one](https://github.com/ossf/scorecard/pull/5605) on [ossf/scorecard](https://github.com/ossf/scorecard) (4 days ago)
+- [:seedling: Add download-failure cases to the client contract suite](https://github.com/ossf/scorecard/pull/5603) on [ossf/scorecard](https://github.com/ossf/scorecard) (4 days ago)
+- [:seedling: Add a contract suite for every remote forge client](https://github.com/ossf/scorecard/pull/5602) on [ossf/scorecard](https://github.com/ossf/scorecard) (5 days ago)
 
 #### ⭐ Recent Stars
 
 - [bagder/FOSDEM](https://github.com/bagder/FOSDEM) - Advice for FOSDEM attendees (3 weeks ago)
-- [ossf/criticality_score](https://github.com/ossf/criticality_score) - Gives criticality score for an open source project (3 weeks ago)
+- [ossf/criticality_score](https://github.com/ossf/criticality_score) - Gives criticality score for an open source project (4 weeks ago)
 - [kaspernissen/flickr-find-me](https://github.com/kaspernissen/flickr-find-me) - Find yourself in a Flickr album and download the originals. Face matching runs locally. (1 month ago)
 - [github/lever](https://github.com/github/lever) - Copilot skills for building feedback loops, delegating safely, and moving repeatable work into automations. (2 months ago)
 - [policylabs/ampel](https://github.com/policylabs/ampel) - 🔴🟡🟢 The Amazing Multipurpose Policy Engine (and L) (2 months ago)
